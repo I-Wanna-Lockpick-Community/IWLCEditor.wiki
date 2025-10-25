@@ -1,6 +1,7 @@
-# Generic Colors
+# Colors
+## Generic Colors
 The colors White, Orange, Purple, Pink, Cyan, and Black can be on keys, door spends, and locks. They have no special properties.
-# Special Colors
+## Special Colors
 * Master-likes
   * [[Master]]
   * [[Quicksilver]]
