@@ -3,24 +3,25 @@ Keys, door spends, and locks all have a color. In Ceditor, the default color for
 The colors White, Orange, Purple, Pink, Cyan, and Black have no special properties.
 They can be on keys, door spends, and locks.
 ## Special Colors
-* Master-likes
-  * [[Master]]
-  * [[Quicksilver]]
-  * [[Dynamite]]
-* Aura colors
-  * [[Red]]
-  * [[Green]]
-  * [[Blue]]
-* Dark Aura colors
-  * [[Maroon]]
-  * [[Forest]]
-  * [[Navy]]
-* Aura Breaker colors
-  * [[Ice]]
-  * [[Mud]]
-  * [[Graffiti]]
-* [[Brown]]
-* [[Pure]]
-* [[Glitch]]
-* [[Stone]]
-* [[None]]
+### Master-likes
+  * Master: When having a nonzero amount, can be activated/cycled to by pressing [X] to destroy a door while spending a Master Key instead of the normal spend. Master or Pure on a door can disallow this effect from happening.
+  * Quicksilver: When having a nonzero amount, can be activated/cycled to by pressing [X] to "open" a copy of a door, without actually spending a copy or needing to meet requirements. The spend direction is based on Quicksilver keys, instead of door copies. Glitch is also changed by doing this. Quicksilver or Pure on doors makes them immune to this.
+  * Dynamite: When having a nonzero amount, will always try to spend as many Dynamite keys to either fully open a door, or spend all Dynamite Keys. 1 Dynamite Key opens 1 copy of a door. Dynamite and Pure are immune.
+### Aura colors
+  * Red: Removes the Frozen effect from doors when you have at least 1 real Red key. Will require more Red keys the more Maroon keys you have.
+  * Green: Removes the Eroded effect from doors when you have at least 5 real Green keys. Will require more Green keys the more Forest keys you have.
+  * Blue: Removes the Painted effect from doors when you have at least 3 real Blue keys. Will require more Blue keys the more Navy keys you have.
+### Dark Aura colors
+  * Maroon: Applies the Frozen effect to doors when you have at least 1 real Maroon key. Will require more Maroon keys the more Red keys you have.
+  * Forest: Applies the Eroded effect to doors when you have at least 5 real Forest keys. Will require more Forest keys the more Green keys you have.
+  * Navy: Applies the Painted effect to doors when you have at least 3 real Navy keys. Will require more Navy keys the more Blue keys you have.
+### Aura Breaker colors
+  * Ice: Can open a Frozen door, counting all the colors on the door as Ice-colored. Does not change Glitch when opening a Frozen door.
+  * Mud: Can open an Eroded door, counting all the colors on the door as Mud-colored. Does not change Glitch when opening an Eroded door.
+  * Graffiti: Can open a Painted door, counting all the colors on the door as Graffiti-colored. Does not change Glitch when opening a Painted door.
+### Miscellaneous
+  * Brown: When you have at least 1 real Brown key, nearby doors that don't have Pure on them will become Cursed, making all the colors on the door Brown. This effect can be removed by having -1 or less real Brown keys.
+  * Pure: Immune to all effects.
+  * Glitch: Changes color to the spend color of the last door opened.
+  * Stone: At the start of a level, is equal to the amount of worlds you have completed.
+  * None: Does not have a key count, resets the level if a None lock is checked. (Lock order matters)
