@@ -1,1 +1,0 @@
-In I Wanna Lockpick, the main mechanic is opening doors with keys of the same color. A door's lock can have any amount of keyholes, and that is how much the door checks and spends. If you have equal to or more keys of the same color as the door than the amount of locks on the door, then the door is "opened" and it gets destroyed.
