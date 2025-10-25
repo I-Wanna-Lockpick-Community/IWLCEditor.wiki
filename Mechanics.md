@@ -1,4 +1,5 @@
 # Colors
+Keys, door spends, and locks all have a color. In Ceditor, the default color for these when first placed is white.
 ## Generic Colors
 The colors White, Orange, Purple, Pink, Cyan, and Black can be on keys, door spends, and locks. They have no special properties.
 ## Special Colors
