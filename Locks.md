@@ -7,10 +7,13 @@ Need you to have 0 real and imaginary keys.
 ## Blast Locks
 Need you to have at least 1 key of its sign. Spends all your keys of that sign.
 ### Partial Blast Locks
-Check if... uhh i think ill leave this part to apia/mathcookie
+Replaces the Blast Lock if the denominator is nonzero.
+First divides your real key count by the real part of the denominator, and your imaginary key count by the imaginary part, and checks if they're equal.
+If a part of the denominator is equal to 0, it does not check for a division there, nor does it check if the quotients are equal.
+Then it spends the amount of the quotient, multiplied by the numerator.
 ## ALL Locks
 Requires your key count to be nonzero and spend all of it.
 ### Partial ALL Locks
-Similar to Partial Blast, except it checks if your entire key count is divisible by the denominator, including complex multiples.
+Similar to Partial Blast, except it checks if your entire key count is divisible by the whole denominator, including complex multiples.
 ## Exact Locks
 Need you to have the EXACT amount of keys on the locks axis.
