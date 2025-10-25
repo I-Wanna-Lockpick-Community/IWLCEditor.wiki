@@ -10,7 +10,7 @@ Need you to have at least 1 key of its sign. Spends all your keys of that sign.
 Check if... uhh i think ill leave this part to apia/mathcookie
 ## ALL Locks
 Requires your key count to be nonzero and spend all of it.
-## Partial ALL Locks
+### Partial ALL Locks
 Similar to Partial Blast, except it checks if your entire key count is divisible by the denominator, including complex multiples.
 ## Exact Locks
 Need you to have the EXACT amount of keys on the locks axis.
