@@ -20,8 +20,8 @@ They can be on keys, door spends, and locks.
   * **Mud**: Can open an Eroded door, counting all the colors on the door as Mud-colored. Does not change Glitch when opening an Eroded door.
   * **Graffiti**: Can open a Painted door, counting all the colors on the door as Graffiti-colored. Does not change Glitch when opening a Painted door.
 ### Miscellaneous
-  * **Brown**: When you have at least 1 real Brown key, nearby doors that don't have Pure on them will become Cursed, making all the colors on the door Brown. This effect can be removed by having -1 or less real Brown keys.
-  * **Pure**: Immune to all effects.
+  * **Brown**: Starts Cursed by default.
+  * **Pure**: Immune to all effects. Cursing a door with Pure will not change its color, but instead disallow it from being cursed by any other color.
   * **Glitch**: Changes color to the spend color of the last door opened.
   * **Stone**: At the start of a level, is equal to the amount of worlds you have completed.
   * **None**: Does not have a key count, resets the level if a None lock is checked. (Lock order matters)
