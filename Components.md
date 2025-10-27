@@ -5,3 +5,4 @@ The level ends upon touching a goal. If there are multiple goals in a level, it 
 ## Key Counter
 Key Counters hold a list of Key Counter Elements. The left and right sides of a key counter can be dragged to change its width to one of three predefined widths. Each Key Counter Element displays the player's held count for a single key color. A Key Counter Element can be dragged up and down to change its relative position within the Key Counter. The color picker in the focus dialog changes the color for the currently selected element.
 ## Player Spawn
+The Player Spawn is where the player will appear when starting the level.
