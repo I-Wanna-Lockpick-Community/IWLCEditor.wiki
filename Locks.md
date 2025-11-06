@@ -22,4 +22,4 @@ Locks may be moved away from their doors to turn them into Remote Locks. A Remot
 ## Negated Locks
 A Negated Lock is considered satisfied if you do not satisfy its usual requirement. Its cost is multiplied by -1.
 ## Armament
-Locks with armaments are unaffected by curses and aura breakers.
+Locks with armaments are unaffected by curses and aura breakers. When standing within a gate with a lock armament, the special effect of the lock's color will be deactivated. A master lock with armament deactivates master keys, a red lock with armament deactivates red aura, etc. Curses are deactivated by their respective colors, but a pure lock with armament also deactivates all curses. A glitch lock with an armament counts as its mimic color for this purpose.
