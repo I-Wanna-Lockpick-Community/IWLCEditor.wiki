@@ -24,10 +24,10 @@ Applies the "Starred" effect to a key color. While a key color is Starred, its c
 Removes the "Starred" effect from a key color.
 
 ## Curser Keys
-Applies the "Cursed" effect to a key color. While a key color is Cursed, and the real component of your count of that key color is positive, doors that the player gets near will themselves be Cursed, changing their locks and spend color to match the cursed color. If the real component of your count of that key color is negative, it removes the curse of that color instead. If you have multiple cursed colors, whichever one you have the largest absolute value of applies (if tied, no door curse occurs).
+Causes a key color to become [Cursed](Mechanics#Curse)
 
 ## Decurser Keys
-Removes the "Cursed" effect from a key color.
+Removes the [Cursed](Mechanics#Curse) effect from a key color.
 
 # Key Modifiers
 
