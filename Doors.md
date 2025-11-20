@@ -6,8 +6,5 @@ Doors are only fully destroyed once their copy count is 0. The requirements and 
 ## Gates
 A Gate is a special kind of door. It cannot be opened (or have Master-like keys used on it), but while you satisfy all of its locks (i.e. you would be able to open it if it were a normal door), the Gate will be intangible. In CEditor, Gates are made by setting the spend color of a Door to the checkerboard option.
 
-## Pure Armament
-If a door's exterior has a Pure Armament, curses will not change the spend color of that door.
-
-## Master Armament
-If a door's exterior has a Master Armament, then opening that door normally will not affect the colors of Glitch objects, but using Master or Dynamite on that door will affect the colors of Glitch objects.
+## Auras
+See the [Aura](Colors#Aura-colors), [Dark Aura](Colors#Dark-Aura-colors), and [Aura Breaker](Colors#Aura-Breaker-colors) colors. An auraed door cannot be normally opened, and is immune to master-likes.
