@@ -15,12 +15,13 @@ The colors White, Orange, Purple, Pink, Cyan, and Black have no special properti
   * **Forest**: Applies the Eroded effect to doors when you have a positive number of real Forest keys, and at least 5 more real Forest keys than real Green keys.
   * **Navy**: Applies the Painted effect to doors when you have a positive number of real Navy keys, and at least 3 more real Navy keys than real Blue keys.
 ### Aura Breaker colors
-  * **Ice**: Can open a Frozen door, counting all the colors on the door as Ice-colored. Does not change Glitch when opening a Frozen door.
-  * **Mud**: Can open an Eroded door, counting all the colors on the door as Mud-colored. Does not change Glitch when opening an Eroded door.
-  * **Graffiti**: Can open a Painted door, counting all the colors on the door as Graffiti-colored. Does not change Glitch when opening a Painted door.
+Aura Breaking is equivalent to a normal open of a door, with all colors on the door interpreted to be the corresponding Aura Breaker Color, except that it does not set [glitch mimic](Mechanics#Glitch).
+  * **Ice**: If you have a nonzero number of Ice keys, all doors with a Frozen Aura and no others can be aura-broken by your Ice keys.
+  * **Mud**: If you have a nonzero number of Mud keys, all doors with a Crumbled Aura and no others can be aura-broken by your Mud keys.
+  * **Graffiti**: If you have a nonzero number of Graffiti keys, all doors with a Painted Aura and no others can be aura-broken by your Graffiti keys.
 ### Miscellaneous
   * **Brown**: Starts [Cursed](Mechanics#Curse) by default.
   * **Pure**: Immune to all effects. Cursing a door with Pure will not change its color, but instead disallow it from being cursed by any other color.
   * **Glitch**: See [Glitch](Mechanics#Glitch)
   * **Stone**: At the start of a level, is equal to the amount of worlds you have completed.
-  * **None**: Keys of this color do nothing. A key counter element of this color will display entirely blank. A lock of this color causes a crash (a focal point-like error) when checked to be unsatisfied (the key count checked will always be 0), and those checked to be satisfied will still not allow normal opens of the door. If there are other locks on the door/gate that are unsatisfied, the crash will not occur. Note that a gate is checked when the level is started and whenever any key count changes. Doors with none as a spend color cannot change none's key count, and cannot set glitch mimic to none.
+  * **None**: Keys of this color do nothing. A key counter element of this color will display entirely blank. A lock of this color causes a crash (a focal point-like error) when checked to be unsatisfied (the key count checked will always be 0), and those checked to be satisfied will still not allow normal opens of the door. If there are other locks on the door/gate that are unsatisfied, the crash will not occur. Note that a gate is checked when the level is started and whenever any key count changes. Doors with none as a spend color cannot change none's key count, and cannot set [glitch mimic](Mechanics#Glitch) to none.
