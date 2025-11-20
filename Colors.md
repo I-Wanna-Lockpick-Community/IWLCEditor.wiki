@@ -3,22 +3,26 @@ Keys, door spends, and locks all have a color. In Ceditor, the default color for
 The colors White, Orange, Purple, Pink, Cyan, and Black have no special properties.
 ## Special Colors
 ### Master-likes
-  * **Master**: When having a nonzero amount, can be activated/cycled to by pressing [X] to destroy a door while spending a Master Key instead of the normal spend. Master or Pure on a door can disallow this effect from happening.
-  * **Quicksilver**: When having a nonzero amount, can be activated/cycled to by pressing [X] to "open" a copy of a door, without actually spending a copy or needing to meet requirements. The spend direction is based on Quicksilver keys, instead of door copies. Glitch is also changed by doing this. Quicksilver or Pure on doors makes them immune to this.
-  * **Dynamite**: When having a nonzero amount, will always try to spend as many Dynamite keys to either fully open a door, or spend all Dynamite Keys. 1 Dynamite Key opens 1 copy of a door. Dynamite and Pure are immune.
+With a nonzero amount, Master-likes that are not forced can be "held" by pressing [X], where they will be used on the next available door you contact. If you have nonzero amounts of multiple Master-like colors, pressing [X] while holding any Master-like except the last will cycle the held Master-like to the next available color. The order is as the colors are described here. Master-likes can be used "from" any of the 4 axial directions (+, -, +i, -i) if you have a positive amount in that direction, and any use will cost one key from that direction. Master-likes that are forced will trigger in all available directions immediately upon contact with an available door, overriding held non-forced Master-likes.
+Master-likes cannot be used on doors with pure components, or components that share color with the Master-like.
+  * **Master**: With a nonzero amount, can be used on a door to subtract one door copy from the direction of the key.
+  * **Quicksilver**: With a nonzero amount, can be used on a door to do everything a Master open does not do that a normal open does, from the direction of the key. To be precise, lock costs are added as normal and spent on the spend color, but multiplied by the direction of the key instead of the door. [Glitch mimic](Mechanics#Glitch) is set to the spend color.
+  * **Dynamite**: Forced. Each dynamite key "explodes" a door copy in its direction. Upon contact with a door, an amount of dynamite keys will be exploded, costing them and subtracting door copies in their direction. If you have enough dynamite keys in the relevant directions to completely open a door, then the amount will be equal to the door's copies. Otherwise, the amount exploded will be equal to the number of dynamite keys you have.
 ### Aura colors
+The Aura effects do not apply to doors with components of the respective Dark Aura color.
   * **Red**: Removes the Frozen effect from doors when you have a positive number of real Red keys, and at least 1 more real Red key than real Maroon keys.
   * **Green**: Removes the Eroded effect from doors when you have a positive number of real Green keys, and at least 5 more real Green keys than real Forest keys.
   * **Blue**: Removes the Painted effect from doors when you have a positive number of real Blue keys, and at least 3 more real Blue keys than real Navy keys.
 ### Dark Aura colors
+The Dark Aura effects do not apply to doors with components of the respective Aura color, nor doors colored entirely to the respective Aura Breaker color.
   * **Maroon**: Applies the Frozen effect to doors when you have a positive number of real Maroon keys, and at least 1 more real Maroon key than real Red keys.
   * **Forest**: Applies the Eroded effect to doors when you have a positive number of real Forest keys, and at least 5 more real Forest keys than real Green keys.
   * **Navy**: Applies the Painted effect to doors when you have a positive number of real Navy keys, and at least 3 more real Navy keys than real Blue keys.
 ### Aura Breaker colors
 Aura Breaking is equivalent to a normal open of a door, with all colors on the door interpreted to be the corresponding Aura Breaker Color, except that it does not set [glitch mimic](Mechanics#Glitch).
-  * **Ice**: If you have a nonzero number of Ice keys, all doors with a Frozen Aura and no others can be aura-broken by your Ice keys.
-  * **Mud**: If you have a nonzero number of Mud keys, all doors with a Crumbled Aura and no others can be aura-broken by your Mud keys.
-  * **Graffiti**: If you have a nonzero number of Graffiti keys, all doors with a Painted Aura and no others can be aura-broken by your Graffiti keys.
+  * **Ice**: With a nonzero amount, all doors with a Frozen Aura and no others can be aura-broken by your Ice keys.
+  * **Mud**: With a nonzero amount, all doors with a Crumbled Aura and no others can be aura-broken by your Mud keys.
+  * **Graffiti**: With a nonzero amount, all doors with a Painted Aura and no others can be aura-broken by your Graffiti keys.
 ### Miscellaneous
   * **Brown**: Starts [Cursed](Mechanics#Curse) by default.
   * **Pure**: Immune to all effects. Cursing a door with Pure will not change its color, but instead disallow it from being cursed by any other color.
