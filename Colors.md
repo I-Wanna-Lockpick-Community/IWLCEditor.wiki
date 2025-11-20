@@ -1,4 +1,4 @@
-Keys, door spends, and locks all have a color. In Ceditor, the default color for these when first placed is white. You can use the color selector to set the currently [focused](Editor_Concepts#Focus) component's color, or enter a color's name, abbreviation, or numerical id with quicksetting by pressing C. (subject to change)
+Keys, door spends, and locks all have a color. In Ceditor, the default color for these when first placed is white. You can use the color selector to set the currently [focused](Editor-Concepts#Focus) component's color, or enter a color's name, abbreviation, or numerical id with quicksetting by pressing C. (subject to change)
 ## Generic Colors
 The colors White, Orange, Purple, Pink, Cyan, and Black have no special properties.
 ## Special Colors
