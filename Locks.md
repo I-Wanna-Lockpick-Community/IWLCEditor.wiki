@@ -1,17 +1,17 @@
-[[Doors]] have them and use them to check for an amount of keys and spend an amount of keys. They can also have 0 or multiple locks, requiring and spending nothing, or requiring all the locks to be fulfilled, and spending the sum of all the locks to the spend color. In CEditor you can choose the size of locks (limited to what sizes the game has), or, when a lock has a specific keycount, its size can be changed automatically.
+Locks are game components that are attached to [[Doors]]. A lock has a color, a type, and other properties depending on type.
 # Lock Types
-## Simple Locks
+## Normal Locks
 Satisfied when the sign of your key count of the relevant axis is equal to its sign and the magnitude of your key count of the relevant axis is higher than or equal to its magnitude. Cost is equal to its count.
 ## Blank Locks
 Satisfied when your key count is 0. Costs 0.
 ## Blast Locks
-Satisfied when the sign of your key count of the relevant axis is equal to the lock's sign. Cost is equal to your key count of the relevant axis.
+Satisfied when the sign of your key count of the relevant axis is equal to the lock's sign. Cost is equal to your key count of the relevant axis, multiplied by the count.
 ### Partial Blast Locks
 Satisfied when your key count (of the relevant axis if the denominator is axial) is a positive integer multiple of the denominator. Costs your keycount, multiplied by the fraction. If the cost would be fractional (for example if a quicksilver key is used), then it is rounded towards zero, although this interaction will be changed in the future and should not be used for IWLC levels.
 When displaying partial blast locks with nonpositive axial denominators, the denominator and numerator are divided by the denominator's sign so that the denominator is positive, with the relevant symbol (X or +, black or white) displayed instead. For example, a ix/2i partial blast lock is displayed as +/2.
 A partial blast lock with a denominator of 0 is not satisfiable, and costs 0.
 ## ALL Locks
-Satisfied when your key count is nonzero. Cost is equal to your key count.
+Satisfied when your key count is nonzero. Cost is equal to your key count, multiplied by the count.
 ### Partial ALL Locks
 Same as Partial Blast, except that any integer nonzero (including complex) multiples of the denominator will satisfy it. Note that this will only cost positive real keys unless a numerator is specified.
 ## Exact Locks
