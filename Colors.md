@@ -23,5 +23,5 @@ Aura Breaking is equivalent to a normal open of a door, with all colors on the d
   * **Brown**: Starts [Cursed](Mechanics#Curse) by default.
   * **Pure**: Immune to all effects. Cursing a door with Pure will not change its color, but instead disallow it from being cursed by any other color.
   * **Glitch**: See [Glitch](Mechanics#Glitch)
-  * **Stone**: At the start of a level, is equal to the amount of worlds you have completed.
+  * **Stone**: This color currently has no special properties.
   * **None**: Keys of this color do nothing. A key counter element of this color will display entirely blank. A lock of this color causes a crash (a focal point-like error) when checked to be unsatisfied (the key count checked will always be 0), and those checked to be satisfied will still not allow normal opens of the door. If there are other locks on the door/gate that are unsatisfied, the crash will not occur. Note that a gate is checked when the level is started and whenever any key count changes. Doors with none as a spend color cannot change none's key count, and cannot set [glitch mimic](Mechanics#Glitch) to none.
