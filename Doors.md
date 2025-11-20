@@ -1,4 +1,4 @@
-Doors are rectangular, solid objects which may have any number of [[Locks]]. When the player touches a door, if their key counts satisfy the conditions of all of the locks on that door, the door opens. A door has a "spend color", and when it opens, each lock spends its cost onto that spend color, even if the lock is a different color.
+Doors are rectangular, solid objects which may have any number of [[Locks]]. When the player touches a door, if their key counts satisfy the conditions of all of the locks on that door, the door opens (referred to as a normal open). A door has a "spend color", and when it opens, each lock spends its cost onto that spend color, even if the lock is a different color.
 
 # Mechanics
 
