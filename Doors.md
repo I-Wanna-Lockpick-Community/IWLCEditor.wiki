@@ -6,7 +6,7 @@ Doors are rectangular, solid objects which may have any number of [[Locks]]. Whe
 Doors are only fully destroyed once their copy count is 0. The requirements and spend amounts of locks are changed based on the sign and axis of the copy being opened. Master and Dynamite Keys change the copy amount of a door without opening it, and Quicksilver Keys open a door without changing its copy amount.
 
 ## Auras
-See the [Aura](Colors#Aura-colors), [Dark Aura](Colors#Dark-Aura-colors), and [Aura Breaker](Colors#Aura-Breaker-colors) colors. An auraed door cannot be normally opened, and is immune to [master-likes](Colors#Master-likes).
+A door can be frozen, crumbled, and/or painted. See the [Aura](Colors#Aura-colors), [Dark Aura](Colors#Dark-Aura-colors), and [Aura Breaker](Colors#Aura-Breaker-colors) colors. An auraed door cannot be normally opened, and is immune to [master-likes](Colors#Master-likes).
 
 # Types
 
