@@ -20,7 +20,7 @@ They can be on keys, door spends, and locks.
   * **Mud**: Can open an Eroded door, counting all the colors on the door as Mud-colored. Does not change Glitch when opening an Eroded door.
   * **Graffiti**: Can open a Painted door, counting all the colors on the door as Graffiti-colored. Does not change Glitch when opening a Painted door.
 ### Miscellaneous
-  * **Brown**: Starts Cursed by default.
+  * **Brown**: Starts [Cursed](Mechanics#Curse) by default.
   * **Pure**: Immune to all effects. Cursing a door with Pure will not change its color, but instead disallow it from being cursed by any other color.
   * **Glitch**: Changes color to the spend color of the last door opened.
   * **Stone**: At the start of a level, is equal to the amount of worlds you have completed.
