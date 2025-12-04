@@ -8,26 +8,16 @@ When a standard Key is collected, it adds its number to your key count of that c
 ## Exact Keys
 Sets your key count of that color to its number, regardless of what it was before.
 
-## Signflip Keys
-Multiplies your key count of that color by -1.
-
 ## Rotor Keys
-Multiplies your key count of that color by i.
-
-## Signflip Rotor Keys
-Multiplies your key count of that color by -i.
+  * **Signflip**: Multiplies your key count of that color by -1.
+  * **Positive Rotor**: Multiplies your key count of that color by i.
+  * **Negative Rotor**: Multiplies your key count of that color by -i.
 
 ## Star Keys
-Applies the "Starred" effect to a key color. While a key color is Starred, its count cannot be changed. Locks will still check that key count, but any changes that would occur to that key count are ignored.
-
-## Unstar Keys
-Removes the "Starred" effect from a key color.
+Applies or removes the [Star](Mechanics#Star) effect from a color, depending on subtype.
 
 ## Curse Keys
-Causes a key color to become [Cursed](Mechanics#Curse)
-
-## Uncurse Keys
-Removes the [Cursed](Mechanics#Curse) effect from a key color.
+Applies or removes the [Cursed](Mechanics#Curse) effect from a color, depending on subtype.
 
 # Key Modifiers
 
