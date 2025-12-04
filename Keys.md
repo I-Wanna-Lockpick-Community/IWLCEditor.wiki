@@ -23,7 +23,7 @@ Applies the "Starred" effect to a key color. While a key color is Starred, its c
 ## Unstar Keys
 Removes the "Starred" effect from a key color.
 
-## Curser Keys
+## Curse Keys
 Causes a key color to become [Cursed](Mechanics#Curse)
 
 ## Decurser Keys
