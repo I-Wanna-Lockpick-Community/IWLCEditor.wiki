@@ -26,7 +26,7 @@ Removes the "Starred" effect from a key color.
 ## Curse Keys
 Causes a key color to become [Cursed](Mechanics#Curse)
 
-## Decurser Keys
+## Uncurse Keys
 Removes the [Cursed](Mechanics#Curse) effect from a key color.
 
 # Key Modifiers
