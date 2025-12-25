@@ -7,7 +7,7 @@ Satisfied when your key count is 0. Costs 0.
 ## Blast Locks
 Satisfied when the sign of your key count of the relevant axis is equal to the lock's sign. Cost is equal to your key count of the relevant axis, multiplied by the count.
 ### Partial Blast Locks
-Satisfied when your key count (of the relevant axis if the denominator is axial) is a positive integer multiple of the denominator. Costs your keycount, multiplied by the fraction. If the cost would be fractional (for example if a quicksilver key is used), then it is rounded towards zero, although this interaction will be changed in the future and should not be used for IWLC levels.
+Satisfied when your key count (of the axis/axes of the denominator) is a positive integer multiple of the denominator. Costs your keycount (of the axis/axes of the denominator), multiplied by the fraction. If the cost would be fractional (for example if a quicksilver key is used), then it is rounded towards zero, although this interaction will be changed in the future and should not be used for IWLC levels.
 When displaying partial blast locks with nonpositive axial denominators, the denominator and numerator are divided by the denominator's sign so that the denominator is positive, with the relevant symbol (X or +, black or white) displayed instead. For example, a ix/2i partial blast lock is displayed as +/2.
 A partial blast lock with a denominator of 0 is not satisfiable, and costs 0.
 ## ALL Locks
