@@ -13,7 +13,7 @@ A partial blast lock with a denominator of 0 is not satisfiable, and costs 0.
 ## ALL Locks
 Satisfied when your key count is nonzero. Cost is equal to your key count, multiplied by the count.
 ### Partial ALL Locks
-Same as Partial Blast, except that any integer nonzero (including complex) multiples of the denominator will satisfy it. Note that this will only cost positive real keys unless a numerator is specified.
+Same as Partial Blast, except that any integer nonzero (including complex) multiples of the denominator will satisfy it, and the keycount from both axes are always used. Note that this will only cost positive real keys unless a numerator is specified.
 ## Exact Locks
 Satisfied when your key count of the relevant axis is exactly equal to the count. Cost is equal to its count.
 # Lock Modifiers
