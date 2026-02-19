@@ -1,0 +1,69 @@
+# How to define a mod (easy)
+- Add a mod in `Mods.mods`. The array is for possible problems in problem detection. Problem detection is the process to make sure your level doesn't still have a mod's mechanics if you decide to remove the mod.
+- Put the mod in `SelectMods.ModTree`.
+- Check for problems in `FindProblems.findProblems()`
+- Set the text for the problem in `ProblemDisplay.getProblemName()`
+
+# How to add a property to a GameComponent (easy)
+Within the component's code:
+- Make a variable
+
+To make it save:
+- Add the variable's name to `PROPERTIES`
+- Increment Saving.FILE_FORMAT_VERSION if it hasn't been already for the upcoming version
+- Add an injector at the start of `LoadV1toCurrent.loadFile()`. Like, one of the things that check the `formatVersion`. You'll figure it out
+
+Interface:
+- In `focusDialog.tscn`, add a button or whatever in a reasonable place. (You'll probably want to enable the button's Toggle Mode)
+- Add a receiver method in the relevant dialog.
+- Connect the `toggled` signal of the button (or the `valueSet` signal of a `NumberEdit` or the `select` signal of a `Selector`) to the receiver method.
+- In `focus()` of the relevant dialog (or `focusComponent()` if it's a component), add a thing that sets the button/whatever's value to that of the object/component.
+- Set its visibility there if it depends on the state of the object.
+- If the visibility depends on a mod being active, put a check in `changedMods()`.
+- If it depends on both, put it in both, but know that `main.focused`/`main.componentFocused` aren't guaranteed to be the component you're looking for (or to be non-null at all), so you'd have to check that.
+
+Hotkey:
+- Add an action in Project Settings -> Input Map. Make sure to follow the naming conventions you see there, and drag it to be near related hotkeys in the list.
+- You don't have to set a default keybind for it if you don't want to.
+- Implement the hotkey in the relevant dialog's `receiveKey()` method.
+- Add a `hotkeySetting` for it in `settingsMenu.tscn`. Just duplicate one of the preexisting ones and configure it.
+
+Hotkey explainer:
+- Add the `explained` group to the button.
+- Add metadata named "explanation" to the button, and put a `ControlExplanation` in it.
+- Each element in the Hotkeys array will replace one `%s` in the explanation.
+
+# How to add a color (easy)
+In `game.gd`:
+- increment `COLORS`
+- add to the end of `COLOR`
+- add name to the end of `COLOR_NAMES`
+- add color defaults to the end of `DEFAULT_HIGH`, `BRIGHT_HIGH`, etc. If the color is textured, these define the debris particle colors
+
+Add to Mods.colors(). The ordering does not matter. UIs check this to see what colors are currently available
+
+## Textured Colors (medium)
+Add number of animation frames in ColorsTextureLoader.colorFrames(), if more than 1. Should be a factor of 12<br>
+For door and lock textures:
+- add to `Game.NONFLAT_COLORS` and `Game.TEXTURED_COLORS`
+- If animated, add to `Game.ANIMATED_COLORS`
+- If textures should tile, add to Game.TILED_TEXTURE_COLORS
+- Assets (where [color] should be replaced with your Game.COLOR_NAMES in lowercase):
+  - add textures to `res://assets/game/colorTexture/[color][frame index, if animated].png`
+  - add glitch textures to `res://assets/game/door/glitch/[color].png`
+  - add lock glitch textures to `res://assets/game/lock/fill/[locksize]glitch/[color].png`
+
+For key textures:
+- add to KeyBulk.TEXTURED_COLORS
+- Assets (where [color] should be replaced with your Game.COLOR_NAMES in lowercase):
+  - add key and glitch textures to `res://assets/game/key/[color]/`
+  - Add default match key combination to `ColorQuicksetSetting.DEFAULT_MATCHES`
+
+## Shader Colors (hard)
+- Add to `Game.NONFLAT_COLORS`.
+- add cases for it in `Door.drawDoor()` and `Lock.drawLock()`. Choose a reasonable canvas item (RID) to draw it with; note that each canvas item can only have one shader, and one set of shader instance parameters.
+- Make the shader, attach it to a material (put these in `res://resources/`), and add a constant for it in `game.gd`.
+- Apply the material to your canvas item using `RenderingServer.canvas_item_set_material`.
+
+If possible, avoid using shader instance parameters.<br>
+If you've never made a shader before, [this tutorial](https://docs.godotengine.org/en/stable/tutorials/shaders/your_first_shader/your_first_2d_shader.html) is decent.
