@@ -4,7 +4,7 @@
 - Check for problems in `FindProblems.findProblems()`
 - Set the text for the problem in `ProblemDisplay.getProblemName()`
 
-# How to add a property to a GameComponent (easy)
+# How to add a property to a GameComponent (medium)
 Within the component's code:
 - Make a variable
 
