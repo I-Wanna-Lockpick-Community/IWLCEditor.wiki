@@ -4,7 +4,7 @@
 - If you don't know what that means:
   - Get [Github Desktop](https://desktop.github.com/download/)
   - In GitHub Desktop: Add -> Clone Repository -> URL -> `I-Wanna-Lockpick-Community/IWLCEditor`
-  - Select "For Contributing to the parent project", or however it goes.
+  - Select "For Contributing to the parent project", or however its worded.
 - Import the project in godot. It's looking for the `project.godot` file.
 - For each meaningful change you make, make a commit with a reasonable name. See the history for (bad) examples.
 - When you're done with everything you wanted to do, make a pull request. I'll check your changes and fix things if necessary.
