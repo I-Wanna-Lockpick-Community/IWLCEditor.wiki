@@ -16,3 +16,5 @@ Adding up the cost of a combo door should not depend on the order the locks were
 All vanilla mechanics should still work, so the system should be able to represent everything Complex can.
 ### Single representation
 There should not be two differing ways to represent an equivalent value. That would be really inconvenient.
+### Exactness
+Values should not be approximate.
