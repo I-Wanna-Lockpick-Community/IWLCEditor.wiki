@@ -1,10 +1,11 @@
-### [[Home]]
-### [[Mechanics]]
+[[Home]]<br>
+[[Mechanics]]
 - [[Colors]]
 - [[Components]]
 - [[Keys]]
 - [[Doors]]
 - [[Locks]]
-### [[Contributing]]
+
+[[Contributing]]
 - [[Editor Concepts]]
 - [[Number Systems]]
