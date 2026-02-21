@@ -7,7 +7,7 @@ The default. Has no ERROR state.
 Numbers are stored as [a,b,c], and represent (a + bi)/c. Equivalent to Q[i].
 
 Slower than the default, but not by too much. Has an ERROR state if the denominator ends up as zero.
-# Future Systems
+# Planned Number Systems
 - Quaternions
 ## Prerequisites for future number systems
 ### Commutative addition
