@@ -1,4 +1,5 @@
-[[Home]]<br>
+[[Home]]
+
 [[Mechanics]]
 - [[Colors]]
 - [[Components]]
