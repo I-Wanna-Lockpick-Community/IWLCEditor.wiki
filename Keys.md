@@ -23,3 +23,5 @@ Applies or removes the [Cursed](Mechanics#Curse) effect from a color, depending 
 
 ## Infinite Keys
 A Key with the Infinite modifier will not disappear when collected. Instead, it will remain active, and once the player is no longer touching it, touching it again will re-collect it.
+### Partial Infinite Keys
+A Partial Infinite Key has a number N next to the infinity sign. When collected, it will become intangible until N-1 more key collects. In a sense, they are only present 1/N of the time.
