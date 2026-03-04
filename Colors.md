@@ -8,7 +8,7 @@ Master-likes cannot be used on doors with pure parts, or parts that share color 
   * **Master**: With a nonzero amount, can be used on a door to subtract one door copy from the direction of the key.
   * **Quicksilver**: With a nonzero amount, can be used on a door to open it, applying its cost and changing [glitch mimic](Mechanics#Glitch), without checking locks or removing a copy, from the direction of the key. [Glitch mimic](Mechanics#Glitch) is set to the spend color.
   * **Dynamite**: Forced. Each dynamite key "explodes" a door copy in its direction, costing it and subtracting the door copy in its direction. Upon contact with a door, an amount of dynamite keys will be exploded. If you have enough dynamite keys in the relevant directions to completely open a door, then the amount will be equal to the door's copies, fully opening the door. Otherwise, the amount exploded will be equal to the number of dynamite keys you have.
-  * **Cosmic**: With a positive amount, can be used on a door to star it, locking its openability and cost, until it is unstarred from the use of a negative amount. Locks with Armaments are exempt from the starring.
+  * **Cosmic**: With a positive amount, can be used on a door to star it, locking its openability, cost, curse status, and mimics until it is unstarred from the use of a negative amount. Locks with Armaments are exempt from the starring.
 ### Aura colors
 The Aura effects do not apply to doors with parts of the respective Dark Aura color.
   * **Red**: Removes the Frozen effect from doors when you have a positive number of real Red keys, and at least 1 more real Red key than real Maroon keys.
@@ -24,10 +24,12 @@ Aura Breaking is equivalent to a normal open of a door, with all colors on the d
   * **Ice**: With a nonzero amount, all doors with a Frozen Aura and no others can be aura-broken by your Ice keys.
   * **Mud**: With a nonzero amount, all doors with a Crumbled Aura and no others can be aura-broken by your Mud keys.
   * **Graffiti**: With a nonzero amount, all doors with a Painted Aura and no others can be aura-broken by your Graffiti keys.
+### Mimic colors
+See [Mimic](Mechanics#Mimic)
+  * **Glitch**: Whenever a door is opened, mimics the spend color
+  * **Error**: Whenever a key is collected, mimics its color
 ### Miscellaneous
   * **Brown**: Starts [Cursed](Mechanics#Curse) by default.
   * **Pure**: Immune to all effects. Cursing a door with Pure will not change its color, but instead disallow it from being cursed by any other color.
-  * **Glitch**: See [Glitch](Mechanics#Glitch)
-  * **Error**: See [Error](Mechanics#Error)
   * **Stone**: This color currently has no special properties.
   * **None**: Keys of this color do nothing. A key counter element of this color will display entirely blank. A lock of this color causes a crash (a focal point-like error) when checked to be unsatisfied (the key count checked will always be 0), and those checked to be satisfied will still not allow normal opens of the door. If there are other locks on the door/gate that are unsatisfied, the crash will not occur. Note that a gate is checked when the level is started and whenever any key count changes. Doors with none as a spend color cannot change none's key count, and cannot set [glitch mimic](Mechanics#Glitch) to none.
