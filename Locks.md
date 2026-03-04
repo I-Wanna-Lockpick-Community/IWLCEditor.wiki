@@ -18,7 +18,7 @@ Same as Partial Blast, except that any integer nonzero (including complex) multi
 Satisfied when your key count of the relevant axis is exactly equal to the count. Cost is equal to its count.
 # Lock Modifiers
 ## Remote Locks
-Technically a different component than a lock, but shares many properties. If a lock is pulled away from a door, it is automatically converted into a Remote Lock connected to that door. A Remote Lock does not perform its check when its door is touched; instead, it checks your key counts when the lock is touched. The result of that check is saved to that lock, and that most recent result is what the door considers when you try to open it. At the start of the level, all Remote Locks perform a cost check, but their verdict is set to false. A remote lock may be connected to multiple doors. Remote locks can be cursed and auraed separately to their doors. Unaffected by signed door copies.
+Technically a different component than a lock, but shares many properties. If a lock is pulled away from a door, it is automatically converted into a Remote Lock connected to that door. A Remote Lock does not perform its check when its door is touched; instead, it checks your key counts when the lock is touched. The result of that check is saved to that lock, and that most recent result is what the door considers when you try to open it. At the start of the level, all Remote Locks perform a cost check, but their verdict is set to false. A remote lock may be connected to multiple doors. Remote locks can be cursed and auraed separately to their doors. Remote locks are unaffected by signed door copies.
 ## Negated Locks
 A Negated Lock is considered satisfied if you do not satisfy its usual requirement. Its cost is multiplied by -1.
 ## Armament
