@@ -11,7 +11,6 @@ Uncredited mods are added by apia.
 ## Benign
 Mods that don't do much.
   * **More Lock Sizes**: Adds the option for locks on combo doors to be of arbitrary sizes
-  * **Error Color**: Adds the [Error](Colors#Miscellaneous) color
   * **More Lock Configurations**: Adds predefined lock configurations for 7, 9, 10, 11, and 13 locks, as well as an alternative configuration for 24 locks. Designs by JustImagineIt and themetah
   * **Zero Cost Locks**: Allows locks to have a cost of zero
   * **Zero Copy Doors**: Allows doors to have zero copies
