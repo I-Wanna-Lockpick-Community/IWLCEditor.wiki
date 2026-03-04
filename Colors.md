@@ -8,6 +8,7 @@ Master-likes cannot be used on doors with pure parts, or parts that share color 
   * **Master**: With a nonzero amount, can be used on a door to subtract one door copy from the direction of the key.
   * **Quicksilver**: With a nonzero amount, can be used on a door to open it, applying its cost and changing [glitch mimic](Mechanics#Glitch), without checking locks or removing a copy, from the direction of the key. [Glitch mimic](Mechanics#Glitch) is set to the spend color.
   * **Dynamite**: Forced. Each dynamite key "explodes" a door copy in its direction, costing it and subtracting the door copy in its direction. Upon contact with a door, an amount of dynamite keys will be exploded. If you have enough dynamite keys in the relevant directions to completely open a door, then the amount will be equal to the door's copies, fully opening the door. Otherwise, the amount exploded will be equal to the number of dynamite keys you have.
+  * **Cosmic**: With a positive amount, can be used on a door to star it, locking its openability and cost, until it is unstarred from the use of a negative amount. Locks with Armaments are exempt from the starring.
 ### Aura colors
 The Aura effects do not apply to doors with parts of the respective Dark Aura color.
   * **Red**: Removes the Frozen effect from doors when you have a positive number of real Red keys, and at least 1 more real Red key than real Maroon keys.
