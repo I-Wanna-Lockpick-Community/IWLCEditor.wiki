@@ -6,6 +6,7 @@
 - [[Keys]]
 - [[Doors]]
 - [[Locks]]
+- [[Mods]]
 
 **[[Contributing]]**
 - [[Editor Concepts]]
