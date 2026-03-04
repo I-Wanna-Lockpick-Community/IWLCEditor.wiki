@@ -6,7 +6,7 @@ The colors White, Orange, Purple, Pink, Cyan, and Black have no special properti
 With a nonzero amount, Master-likes that are not forced can be "held" by pressing [X], where they will be used on the next available door you contact. If you have nonzero amounts of multiple Master-like colors, pressing [X] while holding any Master-like except the last will cycle the held Master-like to the next available color. The order is as the colors are described here. Master-likes can be used "from" any of the 4 axial directions (+, -, +i, -i) if you have a positive amount in that direction, and any use will cost one key from that direction. Master-likes that are forced will trigger in all available directions immediately upon contact with an available door, overriding held non-forced Master-likes.
 Master-likes cannot be used on doors with pure parts, or parts that share color with the Master-like.
   * **Master**: With a nonzero amount, can be used on a door to subtract one door copy from the direction of the key.
-  * **Quicksilver**: With a nonzero amount, can be used on a door to open it, applying its cost and changing [mimic](Mechanics#Mimic), without checking locks or removing a copy, from the direction of the key. [Mimic](Mechanics#Mimic) is set to the spend color.
+  * **Quicksilver**: With a nonzero amount, can be used on a door to open it, applying its cost and changing [Glitch mimic](Colors#Mimic Colors), without checking locks or removing a copy, from the direction of the key. [Mimic](Mechanics#Mimic) is set to the spend color.
   * **Dynamite**: Forced. Each dynamite key "explodes" a door copy in its direction, costing it and subtracting the door copy in its direction. Upon contact with a door, an amount of dynamite keys will be exploded. If you have enough dynamite keys in the relevant directions to completely open a door, then the amount will be equal to the door's copies, fully opening the door. Otherwise, the amount exploded will be equal to the number of dynamite keys you have.
   * **Cosmic**: With a positive amount, can be used on a door to star it, locking its openability, cost, [Curse](Mechanics#Curse) status, and [mimics](Mechanics#Mimic) until it is unstarred from the use of a negative amount. Locks with [Armaments](Locks#Armament) are exempt from the starring.
 ### Aura colors
@@ -20,11 +20,11 @@ The Dark Aura effects do not apply to doors with parts of the respective Aura co
   * **Forest**: Applies the Eroded effect to doors when you have a positive number of real Forest keys, and at least 5 more real Forest keys than real Green keys.
   * **Navy**: Applies the Painted effect to doors when you have a positive number of real Navy keys, and at least 3 more real Navy keys than real Blue keys.
 ### Aura Breaker colors
-Aura Breaking is equivalent to a normal open of a door, with all colors on the door interpreted to be the corresponding Aura Breaker Color, except that it does not set [glitch mimic](Mechanics#Glitch). Doors colored entirely to an Aura Breaker Color cannot have the corresponding aura applied to them from Dark Aura.
+Aura Breaking is equivalent to a normal open of a door, with all colors on the door interpreted to be the corresponding Aura Breaker Color, except that it does not set [Glitch mimic](Colors#Mimic Colors). Doors colored entirely to an Aura Breaker Color cannot have the corresponding aura applied to them from Dark Aura.
   * **Ice**: With a nonzero amount, all doors with a Frozen Aura and no others can be aura-broken by your Ice keys.
   * **Mud**: With a nonzero amount, all doors with a Crumbled Aura and no others can be aura-broken by your Mud keys.
   * **Graffiti**: With a nonzero amount, all doors with a Painted Aura and no others can be aura-broken by your Graffiti keys.
-### Mimic colors
+### Mimic Colors
 See [Mimic](Mechanics#Mimic)
   * **Glitch**: Whenever a door is opened, mimics the spend color
   * **Error**: Whenever a key is collected, mimics its color
