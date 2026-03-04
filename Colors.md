@@ -20,7 +20,7 @@ The Dark Aura effects do not apply to doors with parts of the respective Aura co
   * **Forest**: Applies the Eroded effect to doors when you have a positive number of real Forest keys, and at least 5 more real Forest keys than real Green keys.
   * **Navy**: Applies the Painted effect to doors when you have a positive number of real Navy keys, and at least 3 more real Navy keys than real Blue keys.
 ### Aura Breaker colors
-Aura Breaking is equivalent to a normal open of a door, with all colors on the door interpreted to be the corresponding Aura Breaker Color, except that it does not set [Glitch mimic](Colors#Mimic Colors). Doors colored entirely to an Aura Breaker Color cannot have the corresponding aura applied to them from Dark Aura.
+Aura Breaking is equivalent to a normal open of a door, with all colors on the door interpreted to be the corresponding Aura Breaker Color, except that it does not set [Glitch mimic](Colors#Mimic-Colors). Doors colored entirely to an Aura Breaker Color cannot have the corresponding aura applied to them from Dark Aura.
   * **Ice**: With a nonzero amount, all doors with a Frozen Aura and no others can be aura-broken by your Ice keys.
   * **Mud**: With a nonzero amount, all doors with a Crumbled Aura and no others can be aura-broken by your Mud keys.
   * **Graffiti**: With a nonzero amount, all doors with a Painted Aura and no others can be aura-broken by your Graffiti keys.
