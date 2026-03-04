@@ -1,6 +1,7 @@
 **[[Home]]**
 
-**[[Mechanics]]**
+**Using IWLCEditor**
+- [[Mechanics]]
 - [[Colors]]
 - [[Components]]
 - [[Keys]]
