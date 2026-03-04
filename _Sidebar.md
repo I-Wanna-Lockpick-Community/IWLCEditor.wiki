@@ -9,7 +9,7 @@
 - [[Locks]]
 - [[Mods]]
 
-**[[Contributing]]**
+**[[Contributing]] to IWLCEditor**
 - [[Editor Concepts]]
 - [[Number Systems]]
 
