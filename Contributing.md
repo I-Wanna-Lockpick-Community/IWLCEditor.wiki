@@ -7,7 +7,7 @@
   - Select "For Contributing to the parent project", or however its worded.
 - Import the project in godot. It's looking for the `project.godot` file.
 - For each meaningful change you make, make a commit with a reasonable name. See the history for (bad) examples.
-- When you're done with everything you wanted to do, make a pull request. I'll check your changes and fix things if necessary.
+- When you're done with everything you wanted to do, make a pull request. We'll check your changes and fix things if necessary.
 
 # How to define a mod (easy)
 - Add a mod in `Mods.mods`. The array is for possible problems in problem detection. Problem detection is the process to make sure your level doesn't still have a mod's mechanics if you decide to remove the mod.
