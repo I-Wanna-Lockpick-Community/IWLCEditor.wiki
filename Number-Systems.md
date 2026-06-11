@@ -8,7 +8,7 @@ Numbers are stored as [a,b,c], and represent (a + bi)/c. Equivalent to Q[i].
 
 Slower than the default, but not by too much. Has an ERROR state if the denominator ends up as zero.
 # Planned Number Systems
-- Quaternions
+- Quaternions maybe
 ## Prerequisites for future number systems
 ### Commutative addition
 Adding up the cost of a combo door should not depend on the order the locks were defined.
