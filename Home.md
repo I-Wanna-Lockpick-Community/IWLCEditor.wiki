@@ -1,4 +1,6 @@
-Welcome to the IWL:CEditor wiki!
+Welcome to the IWLCEditor wiki!
 
-IWL:CEditor, or Ceditor for short, is a level editor for I Wanna Lockpick.
-It is currently in development. The first release of Ceditor will coincide with IWL:Continued's first release. It will include all mechanics from worlds 1-12 of the basegame, as well as mechanics from worlds 1-5 of IWL:Continued, and some extra things.
+IWLCEditor, or Ceditor for short, is a level editor for I Wanna Lockpick.
+It is currently in development. The first release of Ceditor coincided with IWL:Continued's first release. It includes all mechanics from worlds 1-12 of the basegame, as well as mechanics from worlds 1-5 of IWL:Continued, and some extra things.
+
+There have been many patches since v1.0, (some of which have added features (lol)). IWLCEditor v1.1 is the next "minor" version, in progress.
