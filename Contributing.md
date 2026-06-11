@@ -76,5 +76,5 @@ For key textures:
 - Make the shader, attach it to a material (put these in `res://resources/`), and add a constant for it in `game.gd`.
 - Apply the material to your canvas item using `RenderingServer.canvas_item_set_material`.
 
-If possible, avoid using shader instance parameters.<br>
+If possible, avoid using shader instance parameters, because there is a limit to amount of instances*parameters that depends on the machine running it that is stupidly low for some machines and still pretty annoying for others.<br>
 If you've never made a shader before, [this tutorial](https://docs.godotengine.org/en/stable/tutorials/shaders/your_first_shader/your_first_2d_shader.html) is decent.
