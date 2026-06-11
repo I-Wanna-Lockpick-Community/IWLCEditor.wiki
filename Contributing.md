@@ -21,7 +21,7 @@ Within the component's code:
 
 To make it save:
 - Add the variable's name to `PROPERTIES`
-- Increment Saving.FILE_FORMAT_VERSION if it hasn't been already for the upcoming version
+- Increment `Saving.FILE_FORMAT_VERSION` if it hasn't been already for the upcoming version
 - Add an injector at the start of `LoadV1toCurrent.loadFile()`. Like, one of the things that check the `formatVersion`. You'll figure it out
 
 Interface:
@@ -58,15 +58,15 @@ Add number of animation frames in ColorsTextureLoader.colorFrames(), if more tha
 For door and lock textures:
 - add to `Game.NONFLAT_COLORS` and `Game.TEXTURED_COLORS`
 - If animated, add to `Game.ANIMATED_COLORS`
-- If textures should tile, add to Game.TILED_TEXTURE_COLORS
-- Assets (where [color] should be replaced with your Game.COLOR_NAMES in lowercase):
+- If textures should tile, add to `Game.TILED_TEXTURE_COLORS`
+- Assets (where [color] should be replaced with your `Game.COLOR_NAMES` in lowercase):
   - add textures to `res://assets/game/colorTexture/[color][frame index, if animated].png`
   - add glitch textures to `res://assets/game/door/glitch/[color].png`
   - add lock glitch textures to `res://assets/game/lock/fill/[locksize]glitch/[color].png`
 
 For key textures:
-- add to KeyBulk.TEXTURED_COLORS
-- Assets (where [color] should be replaced with your Game.COLOR_NAMES in lowercase):
+- add to `KeyBulk.TEXTURED_COLORS`
+- Assets (where [color] should be replaced with your `Game.COLOR_NAMES` in lowercase):
   - add key and glitch textures to `res://assets/game/key/[color]/`
   - Add default match key combination to `ColorQuicksetSetting.DEFAULT_MATCHES`
 
