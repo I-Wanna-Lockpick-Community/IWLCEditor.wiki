@@ -33,7 +33,7 @@ Interface:
 - If the visibility depends on a mod being active, put a check in `changedMods()`.
 - If it depends on both, put it in both, but know that `main.focused`/`main.componentFocused` aren't guaranteed to be the component you're looking for (or to be non-null at all), so you'd have to check that.
 
-Hotkey:
+Hotkey (not necessary but nice to have):
 - Add an action in Project Settings -> Input Map. Make sure to follow the naming conventions you see there, and drag it to be near related hotkeys in the list.
 - You don't have to set a default keybind for it if you don't want to.
 - Implement the hotkey in the relevant dialog's `receiveKey()` method.
