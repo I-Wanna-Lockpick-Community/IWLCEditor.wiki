@@ -54,10 +54,10 @@ In `game.gd`:
 - add name to the end of `COLOR_NAMES`
 - add color defaults to the end of `DEFAULT_HIGH`, `BRIGHT_HIGH`, etc. If the color is textured, these define the debris particle colors
 
-Add to Mods.colors(). The ordering does not matter. UIs check this to see what colors are currently available
+Add to `Mods.colors()`. The ordering does not matter. UIs check this to see what colors are currently available
 
 ## Textured Colors (medium)
-Add number of animation frames in ColorsTextureLoader.colorFrames(), if more than 1. Should be a factor of 12<br>
+Add number of animation frames in `ColorsTextureLoader.colorFrames()`, if more than 1. Should be a factor of 12<br>
 For door and lock textures:
 - add to `Game.NONFLAT_COLORS` and `Game.TEXTURED_COLORS`
 - If animated, add to `Game.ANIMATED_COLORS`
