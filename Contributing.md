@@ -9,6 +9,9 @@
 - For each meaningful change you make, make a commit with a reasonable name. See the history for (bad) examples.
 - When you're done with everything you wanted to do, make a pull request. We'll check your changes and fix things if necessary.
 
+# How to read this
+Properties/functions are described in `monospace blocks`. A property `Foo.bar` means a property named "bar" in a class named "Foo", which can be found in the file "foo.gd", in some folder. You can search by file name in the File System widget in godot, or by any other way you know how to.
+
 # How to define a mod (easy)
 - Add a mod in `Mods.mods`. The array is for possible problems in problem detection. Problem detection is the process to make sure your level doesn't still have a mod's mechanics if you decide to remove the mod.
 - Put the mod in `SelectMods.ModTree`.
