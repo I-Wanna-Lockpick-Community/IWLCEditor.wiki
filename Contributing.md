@@ -27,7 +27,7 @@ To make it save:
 - Increment `Saving.FILE_FORMAT_VERSION` if it hasn't been already for the upcoming version
 - Add an injector at the start of `LoadV1toCurrent.loadFile()`. Like, one of the things that check the `formatVersion`. You'll figure it out
 
-Interface:
+User interface:
 - In `focusDialog.tscn`, add a button or whatever in a reasonable place. (You'll probably want to enable the button's Toggle Mode)
 - Add a receiver method in the relevant dialog.
 - Connect the `toggled` signal of the button (or the `valueSet` signal of a `NumberEdit` or the `select` signal of a `Selector`) to the receiver method.
