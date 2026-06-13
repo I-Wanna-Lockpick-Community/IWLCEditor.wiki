@@ -9,6 +9,8 @@ Components must define the following constants:
 * `PROPERTIES:Array[StringName]`: the properties that should be saved with this component when the level is saved. Remember to also mention in `LoadV1to2`.
 * `ARRAYS:Dictionary[StringName,Variant]`: the arrays that should be saved with this component when the level is saved. The value should be the type of the array. For base types, use a value of the [`Variant.TYPE`](https://docs.godotengine.org/en/stable/classes/class_%40globalscope.html#enum-globalscope-variant-type) enum. Remember to also mention in `LoadV1to2`.
 
+When creating a new component, remember to update `Game.COMPONENTS`, `Game.NON_OBJECT_COMPONENTS`, `Game.RECTANGLE_COMPONENTS`, `Game.RESIZABLE_COMPONENTS`, `LoadV1to2.COMPONENTS` and `LoadV1to2.NON_OBJECT_COMPONENTS`, if necessary.
+
 ## OtherObjects
 These are objects that show up in the other objects search bar. These objects must define the following constants:
 * `SEARCH_ICON:Texture2D`: the image that gets shown in the search menu. Should be 32x32.
