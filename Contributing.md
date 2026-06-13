@@ -12,6 +12,17 @@
 # How to read this
 Properties/functions are described in `monospace blocks`. A property `Foo.bar` means a property named "bar" in a class named "Foo", which can be found in the file "foo.gd", in some folder. You can search by file name in the File System widget in godot, or by any other way you know how to. A `.tscn`, instead, is a filename, referring to a godot [scene](https://docs.godotengine.org/en/stable/getting_started/step_by_step/nodes_and_scenes.html). There are other exceptions but they should be obvious from context.
 
+# Help, I don't understand something!
+- Try reading the code.
+  - If you need to implement something and don't know how, try to figure out how something else does something similar.
+  - If a piece of code is hard to figure out, leave a comment once you figure it out to make it easier for the next person.
+  - If you're worried about writing a comment that isn't useful or succinct or accurate or whatever, don't worry, it'll get caught in the pull request.
+- Try reading the wiki.
+  - Concepts and processes are explained here.
+  - If it's confusing and not on the wiki, try writing it on the wiki.
+  - If you're worried about writing an article/section that isn't useful or succinct or accurate or whatever, you can ask `@_apia_` about it on the discord.
+- Try asking on the discord.
+
 # How to define a mod (easy)
 - Add a mod in `Mods.mods`. The array is for possible problems in problem detection. Problem detection is the process to make sure your level doesn't still have a mod's mechanics if you decide to remove the mod.
 - Put the mod in `SelectMods.ModTree`.
