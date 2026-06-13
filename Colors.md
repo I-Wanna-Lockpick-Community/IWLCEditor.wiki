@@ -26,8 +26,8 @@ Aura Breaking is equivalent to a normal open of a door, with all colors on the d
   * **Graffiti**: With a nonzero amount, all doors with a Painted Aura and no others can be aura-broken by your Graffiti keys.
 ### Mimic Colors
 See [Mimic](Mechanics#Mimic)
-  * **Glitch**: Whenever a door is opened, mimics the spend color
-  * **Error**: Whenever a key is collected, mimics its color
+  * **Glitch**: Whenever a door is opened, mimics the spend color.
+  * **Error**: Whenever a key is collected, mimics its color.
 ### Miscellaneous
   * **Brown**: Starts [Cursed](Mechanics#Curse) by default.
   * **Pure**: Immune to all effects. Cursing a door with Pure will not change its color, but instead disallow it from being cursed by any other color.
