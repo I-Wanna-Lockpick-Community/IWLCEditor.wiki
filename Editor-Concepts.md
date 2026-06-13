@@ -7,7 +7,7 @@ Objects must define the following constants:
 Components must define the following constants:
 * `CREATE_PARAMETERS:Array[StringName]`: the parameters that get passed in a dictionary when instantiating the object. It's mostly so that a non-object component can be forced to be created with a reference to its parent and I thought it would be used more but it should probably be written.
 * `PROPERTIES:Array[StringName]`: the properties that should be saved with this component when the level is saved. Remember to also mention in `LoadV1to2`.
-* `ARRAYS:Dictionary[StringName,Variant]`: the arrays that should be saved with this component when the level is saved. The value should be the type of the array. For base types, use a value of the [Variant.TYPE](https://docs.godotengine.org/en/stable/classes/class_%40globalscope.html#enum-globalscope-variant-type) enum. Remember to also mention in `LoadV1to2`.
+* `ARRAYS:Dictionary[StringName,Variant]`: the arrays that should be saved with this component when the level is saved. The value should be the type of the array. For base types, use a value of the [`Variant.TYPE`](https://docs.godotengine.org/en/stable/classes/class_%40globalscope.html#enum-globalscope-variant-type) enum. Remember to also mention in `LoadV1to2`.
 
 ## OtherObjects
 These are objects that show up in the other objects search bar. These objects must define the following constants:
