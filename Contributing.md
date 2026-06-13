@@ -19,6 +19,7 @@ Properties/functions are described in `monospace blocks`. A property `Foo.bar` m
   - If a piece of code is hard to figure out, leave a comment once you figure it out to make it easier for the next person.
   - If you're worried about writing a comment that isn't useful or succinct or accurate or whatever, don't worry, it'll get caught in the pull request.
 - Try reading the wiki.
+  - Hi! You're doing that! Good job
   - Concepts and processes are explained here.
   - If it's confusing and not on the wiki, try writing it on the wiki.
   - If you're worried about writing an article/section that isn't useful or succinct or accurate or whatever, you can ask `@_apia_` about it on the discord.
