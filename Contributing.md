@@ -14,6 +14,8 @@ Properties/functions are described in `monospace blocks`. A property `Foo.bar` m
 # Help, I don't understand something!
 - Try reading the code.
   - If you need to implement something and don't know how, try to figure out how something else does something similar.
+  - If you don't know what something does, read its code.
+  - If you don't know how something is used, search for mentions of it in files.
   - If a piece of code is hard to figure out, leave a comment once you figure it out to make it easier for the next person.
   - If you're worried about writing a comment that isn't useful or succinct or accurate or whatever, don't worry, it'll get caught in the pull request.
 - Try reading the wiki.
