@@ -66,7 +66,7 @@ In `game.gd`:
 - add to the end of `COLOR`
 - add name to the end of `COLOR_NAMES`
 - add color defaults to the end of `DEFAULT_HIGH`, `BRIGHT_HIGH`, etc. If the color is textured, these define the debris particle colors
-- add a default quickset pattern to `ColorQuicksetSetting.DEFAULT_MATCHES`. This should be unique from the others and reasonably easily activated by a left hand on a qwerty keyboard in resting position.
+- add a default quickset pattern to `ColorQuicksetSetting.DEFAULT_MATCHES`. This should be unique from the others and reasonably easily activated by a left hand on a qwerty keyboard in resting position. The characters of the combination should be in alphabetical order.
 
 Add to `Mods.colors()`. The ordering does not matter. UIs check this to see what colors are currently available
 
