@@ -15,7 +15,7 @@ The Aura effects do not apply to doors with parts of the respective Dark Aura co
   * **Green**: Removes the Eroded effect from doors when you have a positive number of real Green keys, and at least 5 more real Green keys than real Forest keys.
   * **Blue**: Removes the Painted effect from doors when you have a positive number of real Blue keys, and at least 3 more real Blue keys than real Navy keys.
 ### Dark Aura colors
-The Dark Aura effects do not apply to doors with parts of the respective Aura color, nor doors colored entirely to the respective Aura Breaker color.
+The Dark Aura effects do not apply to doors with parts of the respective Aura color.
   * **Maroon**: Applies the Frozen effect to doors when you have a positive number of real Maroon keys, and at least 1 more real Maroon key than real Red keys.
   * **Forest**: Applies the Eroded effect to doors when you have a positive number of real Forest keys, and at least 5 more real Forest keys than real Green keys.
   * **Navy**: Applies the Painted effect to doors when you have a positive number of real Navy keys, and at least 3 more real Navy keys than real Blue keys.
