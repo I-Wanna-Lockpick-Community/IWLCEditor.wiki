@@ -8,6 +8,7 @@ Uncredited mods are added by apia.
   * **Partial Infinite Keys**: Adds the [Partial Infinite](Keys#Partial Infinite Keys) key modifier.
   * **Glistening**: Adds [Glistening](Mechanics#Glistening).
   * **Cosmic Color**: Adds the [Cosmic](Colors#Master-likes) color. Added by Bored
+  * **Elemental Colors**: Adds the [Elemental Colors](Colors#Elemental Colors). Added by BerryGo
 ## Benign
 Mods that don't do much.
   * **More Lock Sizes**: Adds the option for locks on combo doors to be of arbitrary sizes
