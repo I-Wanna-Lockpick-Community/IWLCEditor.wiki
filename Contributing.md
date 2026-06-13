@@ -22,7 +22,7 @@ Properties/functions are described in `monospace blocks`. A property `Foo.bar` m
   - Hi! You're doing that! Good job
   - Concepts and processes are explained here.
   - If it's confusing and not on the wiki, try writing it on the wiki.
-  - If you're worried about writing an article/section that isn't useful or succinct or accurate or whatever, you can ask `@_apia_` about it on the discord.
+  - If you're worried about writing an article/section that isn't useful or succinct or accurate or whatever, you can ask `@_apia_` about it on the discord to check it.
 - Try looking it up.
   - There are ways to find information on the internet, especially if your query is about git or godot or programming. Finding information on the internet is a very important skill for programming in general.
 - Try asking on the discord.
