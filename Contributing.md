@@ -4,10 +4,9 @@
 - If you don't know what that means:
   - Get [Github Desktop](https://desktop.github.com/download/)
   - In GitHub Desktop: Add -> Clone Repository -> URL -> `I-Wanna-Lockpick-Community/IWLCEditor`
-  - Select "For Contributing to the parent project", or however its worded.
 - Import the project in godot. It's looking for the `project.godot` file.
-- For each meaningful change you make, make a commit with a reasonable name. See the history for (bad) examples.
-- When you're done with everything you wanted to do, make a pull request. We'll check your changes and fix things if necessary.
+- For each meaningful change you make, make a **commit** with a reasonable name. See the history for (bad) examples.
+- When you're done with everything you wanted to do, **push to origin**, then make a **pull request**. We'll check your changes and fix things if necessary.
 
 # How to read this
 Properties/functions are described in `monospace blocks`. A property `Foo.bar` means a property named "bar" in a class named "Foo", which can be found in the file "foo.gd", in some folder. You can search by file name in the File System widget in godot, or by any other way you know how to. A `.tscn`, instead, is a filename, referring to a godot [scene](https://docs.godotengine.org/en/stable/getting_started/step_by_step/nodes_and_scenes.html). There are other exceptions but they should be obvious from context.
@@ -21,7 +20,10 @@ Properties/functions are described in `monospace blocks`. A property `Foo.bar` m
   - Concepts and processes are explained here.
   - If it's confusing and not on the wiki, try writing it on the wiki.
   - If you're worried about writing an article/section that isn't useful or succinct or accurate or whatever, you can ask `@_apia_` about it on the discord.
+- Try looking it up.
+  - There are ways to find information on the internet, especially if your query is about git or godot or programming. Finding information on the internet is a very important skill for programming in general.
 - Try asking on the discord.
+  - `@_apia_` is usually available for questions, but you can ask even if they're offline and maybe someone else will know the answer.
 
 # How to define a mod (easy)
 - Add a mod in `Mods.mods`. The array is for possible problems in problem detection. Start with an empty array.
