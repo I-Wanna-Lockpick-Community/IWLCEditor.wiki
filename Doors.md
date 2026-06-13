@@ -1,6 +1,7 @@
 Doors are rectangular, solid objects which may have any number of [[Locks]]. When the player touches a door, all locks on the door are checked from the currently active door copy direction. If they are all satisfied, then a normal open occurs. A normal open adds up all the costs of the locks on the door, and applies it to the player's keycount of the spend color, multiplied by the currently active door copy direction, and one copy in that direction will be subtracted. Once a door reaches zero copies, it opens completely, and disappears.
 
 # Mechanics
+Listed in the order they appear in the focus dialog.
 
 ## Spend Color
 This is the color that will be spent, and that [glitch mimic](Mechanics#Glitch) will be set to, upon a normal open.
