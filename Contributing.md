@@ -24,10 +24,12 @@ Properties/functions are described in `monospace blocks`. A property `Foo.bar` m
 - Try asking on the discord.
 
 # How to define a mod (easy)
-- Add a mod in `Mods.mods`. The array is for possible problems in problem detection. Problem detection is the process to make sure your level doesn't still have a mod's mechanics if you decide to remove the mod.
+- Add a mod in `Mods.mods`. The array is for possible problems in problem detection. Start with an empty array.
 - Put the mod in `SelectMods.ModTree`.
-- Check for problems in `FindProblems.findProblems()`
-- Set the text for the problem in `ProblemDisplay.getProblemName()`
+- For every mechanic you make:
+  - Define a problem in the mod's problems list. Problem detection is the process to make sure your level doesn't still use a mod's mechanics if you decide to remove the mod.
+  - Check for the problem in `FindProblems.findProblems()`
+  - Set the text for the problem in `ProblemDisplay.getProblemName()`
 
 # How to add a property to a GameComponent (medium)
 Within the component's code:
