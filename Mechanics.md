@@ -10,3 +10,4 @@ When something is cursed to a [Mimic Color](Colors#Mimic-Colors), it starts as m
 Parts colored to a [Mimic Color](Colors#Mimic-Colors) will initially start as their respective color, but every time its mimic condition is triggered, it will change to mimic a different color. Parts under a curse at the time of the trigger will not change mimics.
 
 # Glistening
+All colors have an additional glistening key count. Glistening keys add to both your glistening and normal key counts. Glistening locks spend from your glistening count, while other locks do not. Key counts of lower magnitude than or opposite sign to glistening counts will be set to the glistening count, separately in both axes. In other words, the glistening count acts as a signed "lower bound" on your key count.
