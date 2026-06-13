@@ -33,3 +33,7 @@ See [Mimic](Mechanics#Mimic)
   * **Pure**: Immune to all effects. Cursing a door with Pure will not change its color, but instead disallow it from being cursed by any other color.
   * **Stone**: This color currently has no special properties.
   * **None**: Keys of this color do nothing. A key counter element of this color will display entirely blank. A lock of this color causes a crash (a focal point-like error) when checked to be unsatisfied (the key count checked will always be 0), and those checked to be satisfied will still not allow normal opens of the door. If there are other locks on the door/gate that are unsatisfied, the crash will not occur. Note that a gate is checked when the level is started and whenever any key count changes. Doors with none as a spend color cannot change none's key count, and cannot set [glitch mimic](Mechanics#Glitch) to none.
+  * **Fire**: Fire locks are always satisfied, unless they are [negated](Locks#negated-locks).
+  * **Water**: Water locks on a door sum together, spending to your water key count, alongside the main spend of a door.
+  * **Air**: If a lock is otherwise unsatisfied and you have a nonzero amount of air keys, it will be checked against your air keys instead. Such locks will also cost as if they were air colored.
+  * **Earth**: Non-blast earth locks cost all earth keys.
