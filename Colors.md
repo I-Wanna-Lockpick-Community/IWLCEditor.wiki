@@ -31,8 +31,8 @@ See [Mimic](Mechanics#Mimic)
 ### Elemental Colors
   * **Fire**: Fire locks are always satisfied, unless they are [negated](Locks#negated-locks).
   * **Water**: Water locks on a door sum together, spending to your water key count, alongside the main spend of a door.
-  * **Air**: If a lock is otherwise unsatisfied and you have a nonzero amount of air keys, it will be checked against your air keys instead. Such locks will also cost as if they were air colored.
   * **Earth**: Non-blast earth locks cost all earth keys.
+  * **Air**: If a lock is otherwise unsatisfied and you have a nonzero amount of air keys, it will be checked against your air keys instead. Such locks will also cost as if they were air colored.
 ### Miscellaneous
   * **Brown**: Starts [Cursed](Mechanics#Curse) by default.
   * **Pure**: Immune to all effects. Cursing a door with Pure will not change its color, but instead disallow it from being cursed by any other color.
