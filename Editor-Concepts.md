@@ -18,6 +18,13 @@ These are objects that show up in the other objects search bar. These objects mu
 * `SEARCH_KEYWORDS:Array[String]`: the keywords that get shown in the search menu and that you can search by.
 
 # Changes
+Anything the level creator does in the editor that can be undoed is managed by `Changes`. Changes are kept in a stack-like thing, where a change's `do()` and `undo()` methods define what happens as the pointer (`Changes.stackPosition`) moves forward and backwards throughout the stack. Changes references GameComponents by id instead of by direct reference, since if you undo to before something is created then it has to be recreated if you redo back. To add a change, use `Changes.addChange(Changes.<change type>.new(<args>)`, where change type is the name of one of the types that extend `Changes.Change`.
+
+Similarly, things that happen while playing a level is managed by `GameChanges`. They work pretty much the same; use `GameChanges.addChange(GameChanges.<change type>.new(<args>))` to add a GameChange.
+
+When an undo/redo happens, all changes will be rolled back/forward to the nearest `UndoSeparator` in the stack. To add an `UndoSeparator`, call `<Changes or GameChanges>.bufferSave()`. Call this after each "bundle" of changes.
+
+Changes and GameChanges will probably be rewritten to store things as arrays and operate on them with dedicated functions instead of the current object oriented model, for v1.1.
 
 # Focus
 
