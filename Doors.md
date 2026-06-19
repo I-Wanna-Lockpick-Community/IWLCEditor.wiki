@@ -10,7 +10,7 @@ This is the color that will be spent, and that [glitch mimic](Mechanics#Glitch) 
 A door can be frozen, crumbled, and/or painted. See the [Aura](Colors#Aura-colors), [Dark Aura](Colors#Dark-Aura-colors), and [Aura Breaker](Colors#Aura-Breaker-colors) colors. An auraed door cannot be normally opened, and is immune to [master-likes](Colors#Master-likes).
 
 ## Copies
-A door can have any number of copies. The currently active door copy direction is the direction of copies in the axis seen by the lens of truth if there are any copies in that axis, or the direction of copies in the other axis if there are not.
+A door can have any number of copies. The currently active door copy direction is the direction of copies in the axis seen by the lens of truth if there are any copies in that axis, or the direction of copies in the other axis if there are not. Lock numbers are multiplied by the door copy direction.
 ### Zero-copy doors
 If a door starts with zero copies, then attempting a normal or [dynamite](Colors#Master-likes) open on the door will completely open it without checking any locks (though [glitch mimic](Mechanics#Glitch) will still be set), and copies can be added in any direction with [Master](Colors#Master-likes).
 
